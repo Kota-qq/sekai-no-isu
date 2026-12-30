@@ -1,0 +1,1 @@
+{"name":"sekai-no-isu","private":true,"type":"module","scripts":{"dev":"wrangler dev --port 5190 --ip 0.0.0.0","test":"node --test","deploy":"wrangler deploy"}}

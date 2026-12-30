@@ -1,0 +1,7 @@
+.claude/settings.local.json
+.harness/
+node_modules/
+.env*
+.dev.vars
+.wrangler/
+out/
